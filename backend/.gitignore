@@ -1,0 +1,16 @@
+.env
+*.env
+!.env.example
+!sample.env.example
+
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+uploads/*
+!uploads/.gitkeep
+
+vector_store/*
+!vector_store/.gitkeep

@@ -1,6 +1,26 @@
 node_modules/
 dist/
 .env
-backend/.env
-__pycache__/
-*.pyc
+*.env
+!.env.example
+!sample.env.example
+
+# Backend local/runtime files
+backend/.venv/
+backend/__pycache__/
+backend/.pytest_cache/
+backend/uploads/
+backend/vector_store/*
+!backend/vector_store/.gitkeep
+
+# Local tooling
+.cache/
+.vscode/
+
+.pytest_cache/
+
+# Evaluation datasets
+datasets/
+
+# Evaluation outputs
+eval/results/
