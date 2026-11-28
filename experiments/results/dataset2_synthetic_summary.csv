@@ -1,0 +1,3 @@
+dataset,method,precision@5,recall@5,mrr@5,ndcg@5,seconds,jobs_evaluated
+candidate_matching_synthetic,baseline,0.030000000000000006,0.005,0.09166666666666666,0.06674239213027962,0.122955,20
+candidate_matching_synthetic,proposed_decompose_rrf,0.030000000000000006,0.005,0.09166666666666666,0.06674239213027962,73.68188,20

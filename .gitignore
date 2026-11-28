@@ -24,3 +24,7 @@ datasets/
 
 # Evaluation outputs
 eval/results/
+# Experiment temporary files
+experiments/__pycache__/
+experiments/results_test/
+experiments/results_backup_before_rerun/
