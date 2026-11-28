@@ -1,0 +1,2 @@
+dataset,resume_count,query,evaluation
+master_resumes,4817,"Frontend Developer with JavaScript, React, HTML, CSS, REST APIs and responsive web development experience",retrieval-only; no ground-truth labels identified

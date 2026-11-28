@@ -1,0 +1,3 @@
+dataset,method,ndcg@5,seconds,vacancies_evaluated,annotated_resumes_per_vacancy,annotation_method
+vacancy_resume_matching,baseline,0.16862751280159097,0.19192,5,30,"Per vacancy, resume relevance = mean(6 - annotator rank); rank 1=best, rank 5=worst; duplicate ranks preserved; nDCG@5 only"
+vacancy_resume_matching,proposed_decompose_rrf,0.25051554727829883,57.12552000000001,5,30,"Per vacancy, resume relevance = mean(6 - annotator rank); rank 1=best, rank 5=worst; duplicate ranks preserved; nDCG@5 only"
